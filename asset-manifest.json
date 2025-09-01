@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/ASM3-Frontend/static/css/main.1c310be6.css",
+    "main.js": "/ASM3-Frontend/static/js/main.1931e13d.js",
+    "static/media/banner1.jpg": "/ASM3-Frontend/static/media/banner1.4a22881c941f7b645fa8.jpg",
+    "index.html": "/ASM3-Frontend/index.html",
+    "main.1c310be6.css.map": "/ASM3-Frontend/static/css/main.1c310be6.css.map",
+    "main.1931e13d.js.map": "/ASM3-Frontend/static/js/main.1931e13d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1c310be6.css",
+    "static/js/main.1931e13d.js"
+  ]
+}
