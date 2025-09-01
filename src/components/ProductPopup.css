@@ -1,0 +1,62 @@
+/* Backdrop */
+.pp-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 2000;
+  animation: pp-fade 180ms ease forwards;
+}
+
+@keyframes pp-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Dialog */
+.pp-dialog {
+  position: fixed;
+  z-index: 2001;
+  width: min(940px, 92vw);
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.96);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+  animation: pp-zoom 200ms ease forwards;
+}
+
+@keyframes pp-zoom {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -46%) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+.pp-media {
+  background: #f5f7fb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.pp-close {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  width: 32px;
+  height: 32px;
+  line-height: 16px;
+  font-size: 20px;
+  border: 0;
+}

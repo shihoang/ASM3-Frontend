@@ -1,0 +1,98 @@
+.shop-side {
+  position: sticky;
+  top: 88px;
+}
+
+.side-header {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-style: italic;
+  color: #9aa3ad;
+  padding: 8px 12px;
+  background: #f5f7fb;
+  border-radius: 4px;
+  margin-bottom: 6px;
+}
+.side-header-dark {
+  background: #111;
+  color: #fff;
+}
+
+.side-link {
+  width: 100%;
+  text-align: left;
+  border: 0;
+  background: transparent;
+  padding: 8px 12px;
+  border-radius: 4px;
+  color: #444;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.side-link:hover {
+  background: #f1f1f1;
+}
+.side-link.active {
+  background: #efefef;
+  color: #111;
+  font-weight: 600;
+}
+
+.sp-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.sp-media {
+  position: relative;
+  background: #f1f1f1;
+  border-radius: 8px;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 240px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.sp-img {
+  max-height: 240px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.sp-price-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #23a559;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transform: translateY(-10px);
+  opacity: 0;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+.sp-media:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 22px rgba(0, 0, 0, 0.08);
+}
+.sp-media:hover .sp-img {
+  transform: scale(1.06);
+}
+.sp-media:hover .sp-price-badge {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sp-title {
+  font-weight: 500;
+  line-height: 1.35;
+  color: #222;
+  min-height: 3.2em;
+}
+.sp-price {
+  color: #9aa3ad;
+}

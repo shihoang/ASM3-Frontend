@@ -1,0 +1,102 @@
+.detail-page {
+  padding-top: 0.25rem;
+}
+
+/* Title & price */
+.dp-title {
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  line-height: 1.25;
+}
+.dp-price {
+  font-size: 1.25rem;
+  font-style: italic;
+  color: #9aa3ad;
+  margin-bottom: 0.5rem;
+}
+
+/* Meta & buy area */
+.dp-meta {
+  font-size: 0.95rem;
+}
+.dp-buy .form-control {
+  height: 46px;
+}
+
+/* Gallery */
+.mainimg {
+  background: #f5f7fb;
+  border-radius: 8px;
+  padding: 16px;
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mainimg img {
+  max-height: 380px;
+  object-fit: contain;
+}
+
+.thumb {
+  width: 60px;
+  height: 60px;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 4px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.thumb img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+.thumb:hover {
+  border-color: #bbb;
+  transform: translateY(-1px);
+}
+.thumb.active {
+  border-color: #111;
+}
+
+/* Tabs */
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-style: italic;
+  color: #9aa3ad;
+}
+
+/* Description */
+.dp-desc p {
+  margin-bottom: 0.4rem;
+  color: #444;
+}
+
+/* Related */
+.rel-media {
+  background: #f1f1f1;
+  border-radius: 8px;
+  padding: 14px;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.rel-media:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 22px rgba(0, 0, 0, 0.08);
+}
+.rel-title {
+  font-weight: 500;
+  line-height: 1.35;
+  color: #222;
+  min-height: 3.2em;
+}

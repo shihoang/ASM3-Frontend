@@ -1,0 +1,67 @@
+/* NỀN + ẢNH BACKGROUND */
+.auth-wrap {
+  min-height: calc(100vh - 160px);
+  display: flex;
+  align-items: center; /* canh giữa theo chiều dọc */
+  justify-content: center;
+  padding: 56px 16px;
+  background-color: #f5f7fb;
+  background-image: url("/public/assets/banner1.jpg");
+  background-repeat: no-repeat;
+  background-size: min(46vw, 560px); /* đồng hồ to vừa phải */
+  background-position: right 4% center; /* lệch sang phải như mock */
+}
+
+/* Card form nổi phía trước */
+.auth-card {
+  position: relative;
+  width: 760px;
+  max-width: 92vw;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.08);
+  overflow: hidden; /* không cho con bên trong tràn */
+}
+
+.auth-inner {
+  padding: 44px 40px 36px;
+}
+
+.auth-title {
+  text-align: center;
+  margin: 0 0 24px; /* KHỬ margin-top mặc định của h2 */
+  font-size: 32px;
+  font-weight: 600;
+  font-style: italic;
+  letter-spacing: 0.6px;
+}
+
+/* Form control */
+.auth-form .form-control {
+  border: 1px solid #e7e7e7;
+  height: 54px;
+  border-radius: 0;
+  box-shadow: none;
+}
+.auth-submit {
+  height: 52px;
+  border-radius: 0;
+}
+
+.auth-hint {
+  text-align: center;
+  color: #9aa3ad;
+  font-style: italic;
+}
+
+/* Nếu còn thẻ img.auth-side trong JSX thì ẩn luôn để khỏi chiếm chỗ */
+.auth-side {
+  display: none !important;
+}
+
+/* Màn nhỏ: ẩn ảnh nền để tập trung vào form */
+@media (max-width: 992px) {
+  .auth-wrap {
+    background-image: none;
+  }
+}

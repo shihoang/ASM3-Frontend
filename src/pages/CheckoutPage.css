@@ -1,0 +1,18 @@
+.ck-hero {
+  background: #f8f8f8;
+  height: 120px;
+  padding-inline: 24px;
+}
+
+.eyebrow {
+  letter-spacing: 0.2em;
+  color: #888;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.ck-label {
+  color: #888;
+  letter-spacing: 0.06em;
+  font-size: 0.9rem;
+}

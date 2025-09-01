@@ -1,0 +1,78 @@
+:root {
+  --brand: #1f1f1f;
+  --accent: #e8b86d;
+  --muted: #6b6b6b;
+  --footer-bg: #121212;
+  --footer-fg: #ddd;
+}
+
+/* ========== NAVBAR ========== */
+.navbar-boutique .navbar-brand {
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+/* Brand giữa container */
+.navbar-boutique .brand-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%); /* đúng giữa */
+  margin: 0;
+}
+
+.navbar-boutique .nav-link {
+  color: var(--muted);
+}
+.navbar-boutique .nav-link:hover {
+  color: #111;
+}
+.navbar-boutique .nav-link.active {
+  color: var(--accent) !important;
+  font-style: italic;
+}
+
+/* Toggler icon cần navbar-light để hiện icon */
+.navbar-boutique.navbar-light .navbar-toggler {
+  border: none;
+}
+
+/* ========== LAYOUT ========== */
+.site {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.site-content {
+  flex: 1 0 auto;
+}
+
+/* ========== FOOTER ========== */
+.footer-boutique {
+  background: var(--footer-bg);
+  color: var(--footer-fg);
+}
+.footer-boutique h6 {
+  color: #f0e6d2;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+.footer-boutique a {
+  color: #bfbfbf;
+  text-decoration: none;
+}
+.footer-boutique a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+  /* Khi mobile, để brand không bị đè bởi toggler */
+  .navbar-boutique .brand-center {
+    position: static;
+    transform: none;
+    margin-left: 0.5rem;
+  }
+}
